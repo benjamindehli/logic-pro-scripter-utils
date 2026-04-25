@@ -1,0 +1,62 @@
+{
+    "name": "@benjamindehli/logic-pro-scripter-utils",
+    "version": "0.0.1",
+    "description": "TypeScript utilities and type definitions for Logic Pro Scripter API",
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "build:watch": "tsc --watch",
+        "clean": "rimraf dist",
+        "prebuild": "npm run clean",
+        "prepare": "npm run build",
+        "test": "jest",
+        "lint": "eslint src/**/*.ts",
+        "lint:fix": "eslint src/**/*.ts --fix",
+        "format": "prettier --write \"src/**/*.{ts,js,json}\"",
+        "format:check": "prettier --check \"src/**/*.{ts,js,json}\"",
+        "format:all": "prettier --write \"**/*.{ts,js,json,md}\" --ignore-path .gitignore"
+    },
+    "keywords": [
+        "logic-pro",
+        "scripter",
+        "midi",
+        "javascript",
+        "typescript",
+        "music",
+        "daw",
+        "apple"
+    ],
+    "author": "Benjamin Dehli",
+    "license": "GPL-3.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/benjamindehli/logic-pro-scripter-utils.git"
+    },
+    "bugs": {
+        "url": "https://github.com/benjamindehli/logic-pro-scripter-utils/issues"
+    },
+    "homepage": "https://github.com/benjamindehli/logic-pro-scripter-utils#readme",
+    "devDependencies": {
+        "@types/jest": "^29.5.0",
+        "@types/node": "^18.0.0",
+        "@typescript-eslint/eslint-plugin": "^6.0.0",
+        "@typescript-eslint/parser": "^6.0.0",
+        "eslint": "^8.0.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.5",
+        "jest": "^29.5.0",
+        "prettier": "^3.8.3",
+        "rimraf": "^5.0.0",
+        "ts-jest": "^29.1.0",
+        "typescript": "^5.0.0"
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}
