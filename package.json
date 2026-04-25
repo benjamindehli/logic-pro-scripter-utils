@@ -1,6 +1,6 @@
 {
     "name": "@benjamindehli/logic-pro-scripter-utils",
-    "version": "0.0.1",
+    "version": "1.0.0",
     "description": "TypeScript utilities and type definitions for Logic Pro Scripter API",
     "type": "module",
     "main": "dist/index.js",
