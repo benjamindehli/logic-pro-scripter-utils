@@ -100,3 +100,7 @@ logs
 # Test results
 test-results/
 coverage/
+
+# Claude
+.claude/
+CLAUDE.md
